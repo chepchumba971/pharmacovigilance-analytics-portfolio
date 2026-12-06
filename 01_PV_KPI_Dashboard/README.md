@@ -1,4 +1,8 @@
 Pharmacovigilance KPI Dashboard
+
+Disclaimer
+This project was created for learning, portfolio, and demonstration purposes only. All data used in this project is synthetic and does not represent real patients, products, or safety events.
+
 Project Overview
 
 This project demonstrates the development of a Pharmacovigilance Key Performance Indicator (KPI) Dashboard using synthetic adverse event data.
@@ -32,7 +36,4 @@ Serious vs Non-Serious Cases
 Cases by Country
 Cases by Product
 Monthly Reporting Trends
-Future Enhancements
-Compliance metrics
-Signal detection indicators
-Automated reporting workflows
+
