@@ -57,6 +57,16 @@ Dashboard Preview
 
 
 
+Key Insights
+This dashboard enables monitoring of:
+
+Overall ICSR reporting volume
+Serious versus non-serious adverse events
+Reporting trends across countries
+Product-specific reporting patterns
+Monthly safety reporting activity
+These metrics support pharmacovigilance teams in identifying trends and prioritizing safety surveillance activities.
+
 Planned Visualizations
 
 Total ICSR count
