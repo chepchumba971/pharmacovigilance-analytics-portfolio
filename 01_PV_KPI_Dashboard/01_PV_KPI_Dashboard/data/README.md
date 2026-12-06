@@ -1,3 +1,8 @@
+I am a Pharmacovigilance professional transitioning into data science
+Skills: PV Operations, ICSR Management, Signal Detection, Excel, Power BI, Python, 
+Portfolio projects
+Link to the KPI Dashboard project
+
 Dataset
 
 Disclaimer
