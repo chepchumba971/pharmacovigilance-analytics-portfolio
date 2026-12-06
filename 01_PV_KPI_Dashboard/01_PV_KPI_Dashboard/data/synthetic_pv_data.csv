@@ -1,0 +1,501 @@
+Case_ID,Report_Date,Country,Product,Adverse_Event,Seriousness,Outcome,Gender,Age_Group,Report_Source
+PV-0001,23/04/2025,Poland,DrugF,Fever,Serious,Fatal,Male,18-44,Health Authority
+PV-0002,15/08/2025,Poland,DrugE,Rash,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0003,16/07/2025,Netherlands,DrugD,Fever,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0004,05/02/2025,Belgium,DrugE,Dizziness,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0005,20/09/2025,Poland,DrugD,Nausea,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0006,15/01/2025,Poland,DrugA,Rash,Non-Serious,Not Recovered,Male,65+,Health Authority
+PV-0007,02/04/2025,Poland,DrugF,Rash,Serious,Recovered,Male,18-44,Clinical Study
+PV-0008,06/09/2025,Poland,DrugC,Headache,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0009,13/09/2025,Germany,DrugF,Rash,Non-Serious,Recovered,Female,18-44,Literature
+PV-0010,30/03/2025,Spain,DrugE,Nausea,Non-Serious,Recovered,Male,45-64,Literature
+PV-0011,03/01/2025,UK,DrugD,Nausea,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0012,25/01/2025,Netherlands,DrugB,Nausea,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0013,05/02/2025,Poland,DrugE,Nausea,Non-Serious,Recovered,Male,18-44,Spontaneous
+PV-0014,22/06/2025,Spain,DrugD,Fever,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0015,07/12/2025,Poland,DrugD,Pruritus,Non-Serious,Recovered,Female,18-44,Literature
+PV-0016,14/04/2025,Poland,DrugB,Fatigue,Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0017,06/06/2025,Germany,DrugD,Vomiting,Non-Serious,Recovered,Male,18-44,Clinical Study
+PV-0018,25/07/2025,UK,DrugE,Pruritus,Serious,Not Recovered,Male,65+,Literature
+PV-0019,21/11/2025,Netherlands,DrugA,Fever,Serious,Recovering,Female,18-44,Spontaneous
+PV-0020,25/12/2025,UK,DrugD,Fever,Non-Serious,Recovered,Male,18-44,Literature
+PV-0021,29/11/2025,Germany,DrugD,Headache,Non-Serious,Recovering,Male,45-64,Clinical Study
+PV-0022,12/10/2025,Spain,DrugE,Nausea,Serious,Recovering,Male,45-64,Clinical Study
+PV-0023,15/08/2025,Belgium,DrugE,Headache,Serious,Recovering,Female,65+,Literature
+PV-0024,22/06/2025,Netherlands,DrugE,Rash,Non-Serious,Recovering,Male,18-44,Spontaneous
+PV-0025,19/07/2025,Germany,DrugA,Fatigue,Non-Serious,Recovering,Male,65+,Health Authority
+PV-0026,08/10/2025,Belgium,DrugF,Nausea,Non-Serious,Recovering,Male,65+,Clinical Study
+PV-0027,18/08/2025,Netherlands,DrugB,Fatigue,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0028,19/11/2025,Germany,DrugC,Pruritus,Non-Serious,Recovered,Female,65+,Health Authority
+PV-0029,03/09/2025,Italy,DrugE,Fatigue,Non-Serious,Recovering,Female,65+,Literature
+PV-0030,01/10/2025,UK,DrugC,Vomiting,Non-Serious,Not Recovered,Male,45-64,Spontaneous
+PV-0031,01/12/2025,Italy,DrugA,Rash,Serious,Not Recovered,Female,65+,Spontaneous
+PV-0032,15/03/2025,Spain,DrugB,Vomiting,Non-Serious,Recovered,Male,45-64,Spontaneous
+PV-0033,15/01/2025,Poland,DrugB,Rash,Serious,Not Recovered,Female,45-64,Health Authority
+PV-0034,23/01/2025,Belgium,DrugF,Rash,Serious,Recovered,Male,18-44,Health Authority
+PV-0035,12/08/2025,Italy,DrugA,Rash,Serious,Not Recovered,Female,18-44,Literature
+PV-0036,21/12/2025,Belgium,DrugC,Headache,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0037,28/11/2025,UK,DrugD,Fever,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0038,29/08/2025,Belgium,DrugE,Nausea,Serious,Not Recovered,Female,65+,Clinical Study
+PV-0039,29/03/2025,Spain,DrugA,Fatigue,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0040,10/08/2025,Italy,DrugF,Fatigue,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0041,03/02/2025,UK,DrugC,Fever,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0042,17/07/2025,Netherlands,DrugC,Dizziness,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0043,06/09/2025,Netherlands,DrugD,Pruritus,Non-Serious,Recovering,Male,45-64,Literature
+PV-0044,15/12/2025,UK,DrugD,Fatigue,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0045,07/08/2025,Italy,DrugF,Vomiting,Non-Serious,Not Recovered,Male,18-44,Literature
+PV-0046,28/04/2025,Poland,DrugC,Fever,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0047,25/01/2025,Italy,DrugC,Fatigue,Non-Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0048,22/03/2025,UK,DrugD,Headache,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0049,05/05/2025,Netherlands,DrugF,Fatigue,Non-Serious,Recovered,Female,45-64,Health Authority
+PV-0050,18/04/2025,Belgium,DrugA,Pruritus,Non-Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0051,03/04/2025,Netherlands,DrugD,Fatigue,Serious,Recovered,Male,65+,Literature
+PV-0052,11/04/2025,Poland,DrugB,Dizziness,Non-Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0053,14/05/2025,Netherlands,DrugD,Fatigue,Non-Serious,Recovered,Female,65+,Literature
+PV-0054,08/12/2025,France,DrugB,Fever,Non-Serious,Recovered,Male,45-64,Literature
+PV-0055,25/09/2025,Belgium,DrugB,Fever,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0056,15/09/2025,Germany,DrugC,Dizziness,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0057,10/10/2025,UK,DrugB,Fever,Non-Serious,Not Recovered,Male,45-64,Literature
+PV-0058,20/06/2025,France,DrugF,Vomiting,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0059,29/11/2025,Spain,DrugA,Nausea,Serious,Recovered,Female,18-44,Health Authority
+PV-0060,16/11/2025,Spain,DrugC,Pruritus,Non-Serious,Recovered,Female,65+,Literature
+PV-0061,17/08/2025,UK,DrugE,Dizziness,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0062,23/09/2025,Belgium,DrugB,Vomiting,Non-Serious,Recovered,Female,45-64,Literature
+PV-0063,10/08/2025,Germany,DrugA,Dizziness,Serious,Recovering,Female,65+,Health Authority
+PV-0064,06/08/2025,UK,DrugB,Pruritus,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0065,22/04/2025,Germany,DrugB,Dizziness,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0066,21/05/2025,Netherlands,DrugB,Nausea,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0067,10/08/2025,Netherlands,DrugB,Fatigue,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0068,27/02/2025,France,DrugA,Vomiting,Non-Serious,Recovering,Male,65+,Clinical Study
+PV-0069,07/12/2025,Poland,DrugC,Fever,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0070,20/01/2025,Netherlands,DrugA,Pruritus,Non-Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0071,13/09/2025,Belgium,DrugB,Fatigue,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0072,09/07/2025,Poland,DrugA,Fatigue,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0073,27/09/2025,Italy,DrugB,Rash,Non-Serious,Recovering,Female,65+,Literature
+PV-0074,23/02/2025,Poland,DrugD,Rash,Non-Serious,Recovered,Male,65+,Spontaneous
+PV-0075,25/11/2025,Poland,DrugB,Dizziness,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0076,07/11/2025,France,DrugE,Fatigue,Non-Serious,Recovered,Male,18-44,Clinical Study
+PV-0077,01/03/2025,UK,DrugF,Vomiting,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0078,02/10/2025,France,DrugC,Rash,Non-Serious,Not Recovered,Male,65+,Clinical Study
+PV-0079,21/01/2025,Netherlands,DrugB,Fatigue,Non-Serious,Recovering,Male,18-44,Literature
+PV-0080,16/02/2025,Germany,DrugA,Pruritus,Non-Serious,Recovering,Female,45-64,Literature
+PV-0081,18/05/2025,France,DrugA,Vomiting,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0082,25/11/2025,Poland,DrugC,Headache,Serious,Recovered,Male,18-44,Literature
+PV-0083,21/04/2025,Poland,DrugA,Nausea,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0084,04/02/2025,Italy,DrugD,Vomiting,Serious,Fatal,Female,65+,Spontaneous
+PV-0085,18/01/2025,France,DrugD,Fatigue,Serious,Fatal,Male,45-64,Health Authority
+PV-0086,28/12/2025,Poland,DrugD,Vomiting,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0087,12/05/2025,UK,DrugD,Pruritus,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0088,05/07/2025,France,DrugC,Pruritus,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0089,10/09/2025,UK,DrugE,Dizziness,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0090,08/02/2025,Netherlands,DrugF,Nausea,Serious,Fatal,Male,65+,Clinical Study
+PV-0091,07/11/2025,France,DrugB,Nausea,Non-Serious,Recovering,Female,65+,Health Authority
+PV-0092,07/12/2025,Italy,DrugD,Fever,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0093,02/05/2025,France,DrugE,Pruritus,Non-Serious,Recovering,Female,18-44,Literature
+PV-0094,10/04/2025,Netherlands,DrugE,Vomiting,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0095,23/10/2025,Belgium,DrugB,Fatigue,Non-Serious,Recovered,Female,18-44,Clinical Study
+PV-0096,29/12/2025,Poland,DrugD,Fever,Non-Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0097,22/07/2025,UK,DrugC,Vomiting,Serious,Recovering,Male,65+,Clinical Study
+PV-0098,02/02/2025,UK,DrugD,Rash,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0099,01/09/2025,Italy,DrugB,Headache,Non-Serious,Recovering,Male,65+,Health Authority
+PV-0100,25/03/2025,Germany,DrugB,Headache,Serious,Recovering,Female,45-64,Literature
+PV-0101,22/07/2025,UK,DrugE,Rash,Non-Serious,Recovered,Male,18-44,Health Authority
+PV-0102,16/11/2025,Spain,DrugB,Nausea,Non-Serious,Not Recovered,Female,45-64,Health Authority
+PV-0103,25/12/2025,Belgium,DrugD,Dizziness,Non-Serious,Recovering,Male,65+,Literature
+PV-0104,08/11/2025,Poland,DrugE,Rash,Non-Serious,Not Recovered,Male,18-44,Literature
+PV-0105,15/05/2025,Netherlands,DrugC,Vomiting,Non-Serious,Recovered,Female,65+,Clinical Study
+PV-0106,20/02/2025,France,DrugF,Nausea,Non-Serious,Not Recovered,Male,18-44,Literature
+PV-0107,31/07/2025,France,DrugF,Vomiting,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0108,03/03/2025,Germany,DrugD,Fever,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0109,18/05/2025,Netherlands,DrugC,Rash,Non-Serious,Recovered,Female,65+,Clinical Study
+PV-0110,22/11/2025,Belgium,DrugE,Headache,Serious,Recovered,Female,45-64,Clinical Study
+PV-0111,26/09/2025,France,DrugE,Fever,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0112,24/01/2025,Italy,DrugA,Dizziness,Serious,Fatal,Male,65+,Literature
+PV-0113,04/04/2025,Netherlands,DrugF,Rash,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0114,14/03/2025,Spain,DrugC,Fever,Serious,Recovered,Female,18-44,Clinical Study
+PV-0115,05/08/2025,France,DrugB,Nausea,Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0116,11/05/2025,France,DrugF,Rash,Non-Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0117,24/04/2025,France,DrugA,Vomiting,Non-Serious,Recovering,Male,18-44,Spontaneous
+PV-0118,27/07/2025,Germany,DrugA,Fever,Non-Serious,Recovered,Female,65+,Spontaneous
+PV-0119,15/07/2025,Belgium,DrugE,Headache,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0120,12/10/2025,Germany,DrugC,Nausea,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0121,22/09/2025,Germany,DrugA,Rash,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0122,16/02/2025,UK,DrugC,Pruritus,Non-Serious,Recovering,Male,45-64,Literature
+PV-0123,13/05/2025,Belgium,DrugF,Rash,Serious,Recovered,Male,18-44,Literature
+PV-0124,21/05/2025,Italy,DrugF,Dizziness,Serious,Fatal,Male,65+,Literature
+PV-0125,22/06/2025,France,DrugF,Dizziness,Non-Serious,Recovered,Female,65+,Literature
+PV-0126,16/07/2025,France,DrugB,Fatigue,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0127,06/11/2025,Poland,DrugE,Dizziness,Non-Serious,Recovered,Male,18-44,Spontaneous
+PV-0128,01/06/2025,Spain,DrugF,Fatigue,Serious,Fatal,Male,45-64,Health Authority
+PV-0129,01/10/2025,Poland,DrugD,Rash,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0130,20/09/2025,France,DrugE,Nausea,Non-Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0131,26/07/2025,Germany,DrugA,Fever,Serious,Recovering,Male,65+,Spontaneous
+PV-0132,06/01/2025,Poland,DrugD,Rash,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0133,18/12/2025,Italy,DrugE,Headache,Non-Serious,Not Recovered,Female,18-44,Literature
+PV-0134,19/10/2025,France,DrugF,Fatigue,Non-Serious,Recovering,Female,18-44,Health Authority
+PV-0135,31/07/2025,UK,DrugB,Nausea,Serious,Fatal,Male,65+,Literature
+PV-0136,14/08/2025,Spain,DrugD,Pruritus,Non-Serious,Not Recovered,Male,65+,Literature
+PV-0137,12/02/2025,UK,DrugC,Fatigue,Non-Serious,Recovering,Male,65+,Health Authority
+PV-0138,06/05/2025,Poland,DrugA,Rash,Non-Serious,Recovered,Male,65+,Spontaneous
+PV-0139,21/03/2025,Spain,DrugC,Dizziness,Serious,Recovered,Female,65+,Spontaneous
+PV-0140,09/10/2025,Italy,DrugE,Rash,Non-Serious,Recovered,Female,65+,Clinical Study
+PV-0141,30/05/2025,Netherlands,DrugB,Headache,Non-Serious,Recovered,Male,18-44,Health Authority
+PV-0142,25/02/2025,Germany,DrugD,Vomiting,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0143,25/08/2025,Netherlands,DrugF,Vomiting,Non-Serious,Recovered,Female,18-44,Literature
+PV-0144,19/06/2025,Poland,DrugD,Headache,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0145,01/11/2025,France,DrugE,Vomiting,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0146,17/08/2025,Germany,DrugB,Vomiting,Non-Serious,Recovered,Female,18-44,Spontaneous
+PV-0147,15/02/2025,Netherlands,DrugD,Nausea,Non-Serious,Recovering,Female,18-44,Literature
+PV-0148,21/08/2025,UK,DrugB,Nausea,Non-Serious,Recovering,Female,65+,Literature
+PV-0149,21/11/2025,Italy,DrugC,Pruritus,Non-Serious,Not Recovered,Male,65+,Literature
+PV-0150,01/07/2025,Poland,DrugA,Vomiting,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0151,04/02/2025,Italy,DrugC,Vomiting,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0152,09/11/2025,Spain,DrugC,Fatigue,Non-Serious,Recovering,Female,45-64,Health Authority
+PV-0153,17/07/2025,Netherlands,DrugA,Headache,Non-Serious,Recovering,Female,18-44,Literature
+PV-0154,19/06/2025,Belgium,DrugE,Vomiting,Non-Serious,Recovered,Male,65+,Clinical Study
+PV-0155,18/05/2025,Italy,DrugA,Fatigue,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0156,16/05/2025,Spain,DrugA,Pruritus,Non-Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0157,29/07/2025,Germany,DrugA,Vomiting,Non-Serious,Recovering,Female,65+,Health Authority
+PV-0158,09/03/2025,Germany,DrugD,Rash,Non-Serious,Recovering,Male,65+,Spontaneous
+PV-0159,26/01/2025,Spain,DrugF,Pruritus,Serious,Recovering,Female,65+,Clinical Study
+PV-0160,19/07/2025,Italy,DrugE,Dizziness,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0161,08/09/2025,Spain,DrugE,Pruritus,Serious,Fatal,Male,18-44,Literature
+PV-0162,07/10/2025,UK,DrugB,Fatigue,Non-Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0163,24/04/2025,Spain,DrugC,Dizziness,Non-Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0164,24/12/2025,Spain,DrugC,Pruritus,Serious,Recovering,Male,18-44,Health Authority
+PV-0165,11/02/2025,Italy,DrugF,Pruritus,Non-Serious,Not Recovered,Female,45-64,Clinical Study
+PV-0166,25/04/2025,Germany,DrugE,Rash,Serious,Recovered,Female,45-64,Clinical Study
+PV-0167,22/01/2025,Spain,DrugA,Vomiting,Non-Serious,Not Recovered,Male,45-64,Spontaneous
+PV-0168,26/10/2025,Germany,DrugD,Fatigue,Non-Serious,Not Recovered,Male,65+,Literature
+PV-0169,01/10/2025,UK,DrugF,Fever,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0170,07/11/2025,Poland,DrugD,Pruritus,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0171,28/01/2025,Belgium,DrugE,Dizziness,Non-Serious,Recovered,Female,65+,Literature
+PV-0172,09/10/2025,Poland,DrugD,Headache,Non-Serious,Recovered,Female,65+,Spontaneous
+PV-0173,08/11/2025,Poland,DrugA,Fatigue,Non-Serious,Recovering,Female,18-44,Literature
+PV-0174,28/03/2025,Spain,DrugB,Headache,Serious,Not Recovered,Female,65+,Clinical Study
+PV-0175,07/10/2025,Belgium,DrugD,Fever,Non-Serious,Recovered,Female,18-44,Literature
+PV-0176,14/02/2025,Italy,DrugB,Fatigue,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0177,21/01/2025,Germany,DrugF,Nausea,Non-Serious,Recovered,Male,45-64,Literature
+PV-0178,05/08/2025,France,DrugD,Dizziness,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0179,30/12/2025,Italy,DrugD,Vomiting,Non-Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0180,23/10/2025,France,DrugB,Nausea,Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0181,22/12/2025,UK,DrugE,Fatigue,Non-Serious,Recovered,Male,18-44,Clinical Study
+PV-0182,30/03/2025,Poland,DrugC,Vomiting,Serious,Recovered,Female,65+,Spontaneous
+PV-0183,10/01/2025,UK,DrugD,Fatigue,Serious,Recovered,Female,18-44,Clinical Study
+PV-0184,29/08/2025,Germany,DrugE,Rash,Non-Serious,Recovering,Male,65+,Spontaneous
+PV-0185,07/08/2025,Netherlands,DrugE,Nausea,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0186,29/11/2025,Poland,DrugD,Rash,Non-Serious,Not Recovered,Male,65+,Clinical Study
+PV-0187,23/08/2025,UK,DrugA,Fatigue,Non-Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0188,14/03/2025,Netherlands,DrugB,Headache,Non-Serious,Recovered,Female,65+,Clinical Study
+PV-0189,14/11/2025,Spain,DrugC,Fever,Non-Serious,Recovering,Female,65+,Literature
+PV-0190,23/06/2025,Italy,DrugC,Rash,Non-Serious,Recovered,Female,18-44,Clinical Study
+PV-0191,17/01/2025,Germany,DrugF,Fever,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0192,27/12/2025,Poland,DrugA,Fever,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0193,11/12/2025,UK,DrugF,Vomiting,Non-Serious,Recovering,Male,65+,Literature
+PV-0194,02/08/2025,Netherlands,DrugA,Rash,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0195,10/09/2025,Netherlands,DrugF,Nausea,Non-Serious,Recovering,Female,45-64,Literature
+PV-0196,27/07/2025,Spain,DrugF,Dizziness,Non-Serious,Not Recovered,Male,45-64,Literature
+PV-0197,15/08/2025,Italy,DrugE,Pruritus,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0198,11/10/2025,Netherlands,DrugC,Vomiting,Non-Serious,Recovering,Female,18-44,Health Authority
+PV-0199,25/10/2025,Germany,DrugF,Fatigue,Non-Serious,Not Recovered,Female,18-44,Literature
+PV-0200,13/08/2025,Italy,DrugC,Fatigue,Serious,Fatal,Male,45-64,Literature
+PV-0201,11/05/2025,Spain,DrugF,Nausea,Non-Serious,Recovered,Female,18-44,Spontaneous
+PV-0202,13/02/2025,Poland,DrugF,Rash,Non-Serious,Recovered,Female,65+,Health Authority
+PV-0203,18/06/2025,Spain,DrugD,Dizziness,Serious,Recovering,Female,65+,Literature
+PV-0204,09/07/2025,Germany,DrugC,Fever,Serious,Recovering,Male,18-44,Spontaneous
+PV-0205,14/10/2025,Germany,DrugC,Fatigue,Serious,Recovering,Female,65+,Clinical Study
+PV-0206,26/12/2025,Germany,DrugD,Dizziness,Non-Serious,Recovered,Female,45-64,Clinical Study
+PV-0207,25/01/2025,UK,DrugD,Rash,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0208,05/03/2025,Netherlands,DrugE,Nausea,Serious,Recovered,Male,65+,Literature
+PV-0209,14/01/2025,Germany,DrugF,Fever,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0210,18/09/2025,France,DrugC,Rash,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0211,19/04/2025,Italy,DrugA,Dizziness,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0212,13/11/2025,Belgium,DrugA,Fatigue,Non-Serious,Not Recovered,Male,18-44,Literature
+PV-0213,22/08/2025,France,DrugB,Fatigue,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0214,01/06/2025,Netherlands,DrugB,Pruritus,Non-Serious,Recovered,Female,45-64,Spontaneous
+PV-0215,23/03/2025,Belgium,DrugB,Vomiting,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0216,14/08/2025,Poland,DrugC,Headache,Non-Serious,Recovered,Female,65+,Health Authority
+PV-0217,04/07/2025,Italy,DrugE,Fever,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0218,24/01/2025,Poland,DrugA,Fever,Serious,Recovered,Male,45-64,Clinical Study
+PV-0219,17/08/2025,Spain,DrugE,Dizziness,Serious,Fatal,Female,65+,Spontaneous
+PV-0220,03/10/2025,Germany,DrugD,Vomiting,Non-Serious,Not Recovered,Male,65+,Clinical Study
+PV-0221,11/11/2025,Poland,DrugC,Pruritus,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0222,07/06/2025,Belgium,DrugA,Fever,Serious,Recovering,Male,45-64,Health Authority
+PV-0223,08/06/2025,France,DrugF,Dizziness,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0224,10/10/2025,Belgium,DrugB,Nausea,Non-Serious,Recovering,Male,65+,Clinical Study
+PV-0225,15/08/2025,France,DrugC,Headache,Non-Serious,Not Recovered,Female,18-44,Clinical Study
+PV-0226,02/11/2025,Spain,DrugF,Vomiting,Non-Serious,Recovering,Female,18-44,Literature
+PV-0227,03/12/2025,Poland,DrugA,Pruritus,Non-Serious,Recovered,Female,18-44,Spontaneous
+PV-0228,31/05/2025,Spain,DrugD,Nausea,Non-Serious,Recovered,Male,45-64,Spontaneous
+PV-0229,03/11/2025,Germany,DrugB,Nausea,Non-Serious,Recovered,Male,18-44,Literature
+PV-0230,03/04/2025,Netherlands,DrugD,Fever,Serious,Recovering,Male,65+,Health Authority
+PV-0231,10/03/2025,UK,DrugD,Nausea,Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0232,20/11/2025,Belgium,DrugA,Nausea,Non-Serious,Recovered,Female,65+,Health Authority
+PV-0233,03/07/2025,Belgium,DrugC,Dizziness,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0234,13/09/2025,UK,DrugA,Rash,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0235,11/06/2025,Belgium,DrugB,Fatigue,Serious,Recovering,Male,45-64,Health Authority
+PV-0236,23/05/2025,Italy,DrugD,Pruritus,Serious,Recovered,Female,45-64,Literature
+PV-0237,26/01/2025,Poland,DrugA,Vomiting,Non-Serious,Recovered,Male,45-64,Literature
+PV-0238,23/06/2025,Netherlands,DrugE,Pruritus,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0239,09/11/2025,Netherlands,DrugA,Rash,Non-Serious,Recovered,Female,18-44,Literature
+PV-0240,16/11/2025,Italy,DrugE,Dizziness,Serious,Fatal,Male,65+,Spontaneous
+PV-0241,22/11/2025,Italy,DrugC,Nausea,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0242,30/06/2025,Germany,DrugB,Rash,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0243,08/12/2025,UK,DrugA,Fatigue,Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0244,05/12/2025,Belgium,DrugC,Fever,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0245,03/09/2025,Germany,DrugB,Rash,Serious,Recovered,Female,18-44,Health Authority
+PV-0246,05/01/2025,Italy,DrugD,Vomiting,Serious,Recovered,Male,65+,Clinical Study
+PV-0247,25/06/2025,Poland,DrugC,Nausea,Non-Serious,Recovering,Female,65+,Spontaneous
+PV-0248,01/06/2025,France,DrugE,Fatigue,Serious,Recovered,Male,45-64,Clinical Study
+PV-0249,04/12/2025,Italy,DrugB,Fatigue,Non-Serious,Recovering,Female,45-64,Health Authority
+PV-0250,16/12/2025,Spain,DrugB,Fever,Non-Serious,Not Recovered,Male,45-64,Literature
+PV-0251,23/12/2025,Poland,DrugE,Dizziness,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0252,14/06/2025,Germany,DrugC,Nausea,Serious,Recovered,Female,65+,Literature
+PV-0253,14/01/2025,Germany,DrugF,Nausea,Non-Serious,Recovering,Male,18-44,Literature
+PV-0254,11/09/2025,France,DrugA,Nausea,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0255,11/07/2025,Spain,DrugE,Dizziness,Non-Serious,Recovered,Female,45-64,Literature
+PV-0256,10/05/2025,UK,DrugE,Vomiting,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0257,27/06/2025,Netherlands,DrugB,Headache,Non-Serious,Recovered,Male,18-44,Health Authority
+PV-0258,13/03/2025,Poland,DrugF,Fever,Serious,Recovering,Male,65+,Clinical Study
+PV-0259,03/12/2025,Poland,DrugB,Fatigue,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0260,26/11/2025,Belgium,DrugD,Pruritus,Non-Serious,Recovering,Male,45-64,Literature
+PV-0261,13/09/2025,Spain,DrugD,Fever,Serious,Fatal,Female,18-44,Literature
+PV-0262,28/06/2025,Italy,DrugF,Pruritus,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0263,28/08/2025,Belgium,DrugA,Vomiting,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0264,28/12/2025,UK,DrugE,Nausea,Non-Serious,Not Recovered,Male,65+,Clinical Study
+PV-0265,27/07/2025,Netherlands,DrugE,Vomiting,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0266,07/12/2025,Belgium,DrugB,Headache,Serious,Recovered,Female,65+,Health Authority
+PV-0267,09/06/2025,Netherlands,DrugF,Fatigue,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0268,22/02/2025,Poland,DrugB,Rash,Non-Serious,Recovered,Male,18-44,Spontaneous
+PV-0269,27/12/2025,Italy,DrugA,Rash,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0270,26/11/2025,Netherlands,DrugC,Dizziness,Non-Serious,Recovered,Female,45-64,Clinical Study
+PV-0271,16/03/2025,UK,DrugF,Rash,Non-Serious,Recovering,Male,65+,Spontaneous
+PV-0272,03/01/2025,Germany,DrugF,Fatigue,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0273,02/08/2025,Spain,DrugD,Rash,Non-Serious,Recovered,Male,18-44,Literature
+PV-0274,13/09/2025,Belgium,DrugB,Pruritus,Serious,Not Recovered,Female,45-64,Health Authority
+PV-0275,20/11/2025,France,DrugA,Nausea,Non-Serious,Recovering,Male,18-44,Spontaneous
+PV-0276,16/05/2025,Germany,DrugB,Vomiting,Serious,Recovered,Male,45-64,Literature
+PV-0277,24/04/2025,Belgium,DrugE,Vomiting,Non-Serious,Not Recovered,Female,18-44,Literature
+PV-0278,28/10/2025,Belgium,DrugA,Pruritus,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0279,06/02/2025,UK,DrugC,Pruritus,Serious,Recovered,Male,65+,Health Authority
+PV-0280,22/09/2025,Germany,DrugF,Fever,Serious,Fatal,Male,45-64,Clinical Study
+PV-0281,05/12/2025,Poland,DrugE,Fever,Non-Serious,Recovered,Male,65+,Spontaneous
+PV-0282,12/02/2025,UK,DrugD,Nausea,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0283,28/08/2025,Poland,DrugE,Pruritus,Non-Serious,Recovering,Female,45-64,Health Authority
+PV-0284,19/10/2025,Italy,DrugB,Nausea,Non-Serious,Not Recovered,Male,65+,Clinical Study
+PV-0285,10/03/2025,Italy,DrugE,Pruritus,Serious,Recovered,Male,18-44,Spontaneous
+PV-0286,05/10/2025,France,DrugE,Pruritus,Non-Serious,Not Recovered,Male,45-64,Spontaneous
+PV-0287,17/07/2025,Belgium,DrugE,Fever,Non-Serious,Not Recovered,Male,65+,Health Authority
+PV-0288,16/03/2025,Poland,DrugC,Nausea,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0289,15/04/2025,Germany,DrugA,Rash,Non-Serious,Recovered,Female,65+,Clinical Study
+PV-0290,16/10/2025,Italy,DrugF,Fatigue,Non-Serious,Recovered,Male,65+,Spontaneous
+PV-0291,08/12/2025,France,DrugB,Vomiting,Non-Serious,Recovering,Male,65+,Health Authority
+PV-0292,15/08/2025,Germany,DrugB,Fever,Non-Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0293,22/10/2025,UK,DrugC,Pruritus,Serious,Recovering,Female,45-64,Literature
+PV-0294,10/04/2025,Netherlands,DrugD,Fever,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0295,21/03/2025,Italy,DrugC,Vomiting,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0296,03/12/2025,UK,DrugC,Pruritus,Serious,Fatal,Female,45-64,Spontaneous
+PV-0297,08/12/2025,Poland,DrugF,Fever,Non-Serious,Recovering,Male,45-64,Literature
+PV-0298,30/09/2025,UK,DrugB,Headache,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0299,05/10/2025,Germany,DrugB,Nausea,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0300,14/05/2025,Germany,DrugD,Pruritus,Non-Serious,Recovered,Female,65+,Spontaneous
+PV-0301,19/02/2025,Italy,DrugE,Headache,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0302,14/05/2025,Germany,DrugC,Rash,Serious,Recovered,Male,45-64,Health Authority
+PV-0303,15/07/2025,Italy,DrugA,Rash,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0304,17/05/2025,Germany,DrugB,Fever,Non-Serious,Recovered,Female,18-44,Spontaneous
+PV-0305,23/07/2025,UK,DrugA,Fever,Non-Serious,Recovered,Female,45-64,Literature
+PV-0306,20/04/2025,Germany,DrugC,Fever,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0307,02/10/2025,Netherlands,DrugA,Vomiting,Non-Serious,Recovered,Female,45-64,Spontaneous
+PV-0308,17/04/2025,Netherlands,DrugB,Headache,Non-Serious,Recovered,Female,45-64,Spontaneous
+PV-0309,05/12/2025,Spain,DrugA,Pruritus,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0310,03/06/2025,France,DrugD,Fever,Serious,Recovering,Male,18-44,Spontaneous
+PV-0311,24/09/2025,UK,DrugB,Rash,Serious,Fatal,Male,65+,Spontaneous
+PV-0312,19/11/2025,Spain,DrugC,Fever,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0313,25/03/2025,UK,DrugE,Vomiting,Non-Serious,Not Recovered,Male,45-64,Literature
+PV-0314,09/06/2025,France,DrugB,Dizziness,Serious,Fatal,Female,45-64,Clinical Study
+PV-0315,26/11/2025,Belgium,DrugA,Fever,Non-Serious,Recovering,Male,18-44,Spontaneous
+PV-0316,06/06/2025,Spain,DrugB,Headache,Serious,Not Recovered,Male,45-64,Spontaneous
+PV-0317,10/06/2025,Poland,DrugF,Rash,Serious,Fatal,Female,65+,Literature
+PV-0318,05/05/2025,Germany,DrugD,Pruritus,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0319,17/04/2025,Netherlands,DrugA,Pruritus,Non-Serious,Recovered,Male,65+,Clinical Study
+PV-0320,01/08/2025,Germany,DrugE,Dizziness,Non-Serious,Recovering,Male,65+,Spontaneous
+PV-0321,14/12/2025,France,DrugB,Vomiting,Non-Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0322,29/11/2025,Belgium,DrugD,Fatigue,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0323,18/06/2025,Belgium,DrugE,Rash,Non-Serious,Recovering,Female,65+,Health Authority
+PV-0324,13/04/2025,Belgium,DrugD,Fatigue,Non-Serious,Recovering,Male,18-44,Literature
+PV-0325,13/12/2025,Spain,DrugA,Pruritus,Non-Serious,Recovering,Male,18-44,Literature
+PV-0326,29/03/2025,Poland,DrugD,Headache,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0327,15/08/2025,Italy,DrugB,Fatigue,Non-Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0328,29/04/2025,Poland,DrugC,Fever,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0329,30/04/2025,France,DrugB,Fever,Non-Serious,Recovering,Male,65+,Literature
+PV-0330,24/06/2025,Belgium,DrugA,Headache,Serious,Fatal,Female,18-44,Clinical Study
+PV-0331,09/12/2025,Germany,DrugD,Pruritus,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0332,07/08/2025,UK,DrugB,Nausea,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0333,09/03/2025,France,DrugA,Rash,Serious,Not Recovered,Female,65+,Literature
+PV-0334,23/04/2025,France,DrugC,Vomiting,Serious,Fatal,Male,65+,Health Authority
+PV-0335,27/02/2025,France,DrugB,Rash,Serious,Fatal,Female,45-64,Clinical Study
+PV-0336,16/07/2025,Netherlands,DrugE,Dizziness,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0337,10/05/2025,UK,DrugA,Dizziness,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0338,12/04/2025,UK,DrugC,Dizziness,Non-Serious,Recovering,Male,45-64,Clinical Study
+PV-0339,09/02/2025,UK,DrugE,Pruritus,Non-Serious,Recovered,Female,45-64,Health Authority
+PV-0340,27/05/2025,Italy,DrugE,Rash,Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0341,13/07/2025,Spain,DrugB,Fatigue,Serious,Fatal,Female,65+,Health Authority
+PV-0342,03/01/2025,France,DrugB,Pruritus,Non-Serious,Recovering,Male,45-64,Literature
+PV-0343,11/03/2025,Germany,DrugF,Dizziness,Non-Serious,Recovered,Male,18-44,Health Authority
+PV-0344,24/08/2025,Italy,DrugF,Pruritus,Serious,Recovering,Male,18-44,Clinical Study
+PV-0345,09/03/2025,Germany,DrugA,Headache,Non-Serious,Recovering,Male,18-44,Spontaneous
+PV-0346,15/11/2025,Germany,DrugA,Dizziness,Non-Serious,Recovering,Female,18-44,Spontaneous
+PV-0347,10/04/2025,Italy,DrugA,Fatigue,Non-Serious,Not Recovered,Male,65+,Health Authority
+PV-0348,09/03/2025,UK,DrugF,Fever,Non-Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0349,06/02/2025,Italy,DrugE,Headache,Non-Serious,Recovered,Male,65+,Literature
+PV-0350,26/10/2025,Netherlands,DrugF,Nausea,Serious,Fatal,Female,65+,Clinical Study
+PV-0351,10/04/2025,Germany,DrugD,Fatigue,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0352,11/09/2025,Belgium,DrugB,Rash,Non-Serious,Recovering,Male,65+,Health Authority
+PV-0353,31/10/2025,Belgium,DrugF,Dizziness,Serious,Not Recovered,Male,65+,Spontaneous
+PV-0354,15/08/2025,Poland,DrugF,Headache,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0355,16/06/2025,Netherlands,DrugB,Fever,Non-Serious,Recovered,Male,65+,Clinical Study
+PV-0356,23/09/2025,Netherlands,DrugF,Headache,Non-Serious,Recovered,Male,45-64,Health Authority
+PV-0357,08/09/2025,Spain,DrugC,Vomiting,Non-Serious,Recovering,Male,18-44,Clinical Study
+PV-0358,02/02/2025,Netherlands,DrugE,Vomiting,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0359,25/06/2025,Spain,DrugE,Fatigue,Non-Serious,Recovered,Female,65+,Literature
+PV-0360,19/05/2025,Netherlands,DrugD,Rash,Non-Serious,Not Recovered,Female,45-64,Clinical Study
+PV-0361,24/10/2025,France,DrugC,Dizziness,Serious,Recovering,Male,65+,Literature
+PV-0362,08/08/2025,Belgium,DrugD,Fever,Serious,Not Recovered,Female,18-44,Literature
+PV-0363,18/05/2025,France,DrugF,Pruritus,Serious,Not Recovered,Male,45-64,Spontaneous
+PV-0364,06/08/2025,UK,DrugB,Fatigue,Serious,Not Recovered,Male,65+,Literature
+PV-0365,21/10/2025,Poland,DrugA,Vomiting,Non-Serious,Recovering,Male,45-64,Literature
+PV-0366,10/03/2025,Italy,DrugD,Fever,Non-Serious,Recovering,Female,65+,Spontaneous
+PV-0367,16/08/2025,Spain,DrugA,Fatigue,Serious,Fatal,Male,18-44,Literature
+PV-0368,07/11/2025,UK,DrugC,Dizziness,Non-Serious,Not Recovered,Female,45-64,Health Authority
+PV-0369,13/07/2025,Belgium,DrugC,Rash,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0370,17/03/2025,Spain,DrugC,Dizziness,Non-Serious,Recovered,Male,65+,Health Authority
+PV-0371,11/07/2025,Germany,DrugC,Headache,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0372,15/10/2025,Spain,DrugC,Fatigue,Serious,Not Recovered,Female,65+,Spontaneous
+PV-0373,22/10/2025,Spain,DrugF,Vomiting,Non-Serious,Recovered,Male,45-64,Spontaneous
+PV-0374,28/01/2025,UK,DrugF,Vomiting,Non-Serious,Recovering,Female,65+,Literature
+PV-0375,02/09/2025,Germany,DrugB,Nausea,Serious,Recovering,Female,18-44,Clinical Study
+PV-0376,30/05/2025,Poland,DrugA,Nausea,Non-Serious,Not Recovered,Female,18-44,Clinical Study
+PV-0377,02/09/2025,Germany,DrugA,Fatigue,Non-Serious,Not Recovered,Female,18-44,Health Authority
+PV-0378,16/03/2025,Poland,DrugE,Rash,Non-Serious,Recovering,Female,65+,Clinical Study
+PV-0379,24/12/2025,France,DrugE,Headache,Non-Serious,Recovering,Male,65+,Literature
+PV-0380,12/08/2025,UK,DrugA,Dizziness,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0381,31/03/2025,UK,DrugE,Fever,Non-Serious,Recovering,Female,18-44,Literature
+PV-0382,07/04/2025,Germany,DrugE,Fever,Serious,Recovering,Female,18-44,Clinical Study
+PV-0383,22/08/2025,Poland,DrugC,Nausea,Non-Serious,Recovered,Female,18-44,Spontaneous
+PV-0384,01/03/2025,Spain,DrugB,Nausea,Non-Serious,Recovering,Male,18-44,Health Authority
+PV-0385,30/01/2025,Poland,DrugB,Fatigue,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0386,16/10/2025,Netherlands,DrugF,Dizziness,Serious,Fatal,Female,45-64,Clinical Study
+PV-0387,31/08/2025,Netherlands,DrugE,Dizziness,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0388,27/06/2025,Poland,DrugF,Nausea,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0389,23/05/2025,France,DrugD,Headache,Non-Serious,Not Recovered,Male,18-44,Health Authority
+PV-0390,09/01/2025,Netherlands,DrugB,Vomiting,Serious,Fatal,Male,65+,Literature
+PV-0391,11/03/2025,France,DrugD,Fatigue,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0392,16/02/2025,Germany,DrugB,Vomiting,Non-Serious,Recovering,Female,45-64,Spontaneous
+PV-0393,06/07/2025,France,DrugA,Nausea,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0394,07/01/2025,Belgium,DrugF,Vomiting,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0395,28/04/2025,UK,DrugE,Fever,Non-Serious,Recovering,Male,45-64,Health Authority
+PV-0396,02/04/2025,UK,DrugA,Pruritus,Non-Serious,Recovering,Female,45-64,Literature
+PV-0397,12/11/2025,Belgium,DrugE,Dizziness,Serious,Recovered,Female,18-44,Spontaneous
+PV-0398,26/12/2025,UK,DrugB,Fever,Non-Serious,Not Recovered,Male,65+,Health Authority
+PV-0399,14/12/2025,UK,DrugA,Rash,Serious,Fatal,Male,18-44,Clinical Study
+PV-0400,19/12/2025,Belgium,DrugE,Headache,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0401,18/07/2025,Spain,DrugA,Vomiting,Non-Serious,Recovered,Male,18-44,Literature
+PV-0402,11/01/2025,Italy,DrugB,Headache,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0403,28/05/2025,Italy,DrugF,Fatigue,Non-Serious,Recovered,Female,65+,Literature
+PV-0404,03/05/2025,Italy,DrugB,Pruritus,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0405,17/05/2025,Belgium,DrugD,Rash,Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0406,17/05/2025,Poland,DrugE,Fever,Serious,Not Recovered,Female,65+,Literature
+PV-0407,16/08/2025,Netherlands,DrugF,Headache,Non-Serious,Recovering,Female,18-44,Health Authority
+PV-0408,10/05/2025,Germany,DrugF,Fatigue,Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0409,18/04/2025,Netherlands,DrugB,Pruritus,Non-Serious,Recovered,Male,65+,Literature
+PV-0410,04/01/2025,France,DrugB,Pruritus,Non-Serious,Recovering,Female,65+,Literature
+PV-0411,15/10/2025,France,DrugF,Pruritus,Serious,Fatal,Male,65+,Clinical Study
+PV-0412,20/07/2025,UK,DrugE,Vomiting,Non-Serious,Recovering,Female,65+,Health Authority
+PV-0413,16/04/2025,Spain,DrugA,Fever,Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0414,29/01/2025,Poland,DrugD,Vomiting,Non-Serious,Recovering,Male,45-64,Spontaneous
+PV-0415,16/05/2025,Spain,DrugD,Fever,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0416,01/11/2025,Poland,DrugD,Dizziness,Serious,Not Recovered,Male,45-64,Clinical Study
+PV-0417,10/01/2025,Belgium,DrugC,Headache,Non-Serious,Recovered,Male,65+,Literature
+PV-0418,15/12/2025,Netherlands,DrugB,Nausea,Non-Serious,Not Recovered,Female,45-64,Clinical Study
+PV-0419,06/04/2025,Spain,DrugB,Vomiting,Serious,Recovered,Female,45-64,Spontaneous
+PV-0420,23/10/2025,Spain,DrugE,Fatigue,Non-Serious,Recovering,Male,45-64,Spontaneous
+PV-0421,23/12/2025,UK,DrugC,Fatigue,Serious,Fatal,Male,45-64,Health Authority
+PV-0422,21/01/2025,Spain,DrugB,Fatigue,Non-Serious,Recovered,Female,18-44,Literature
+PV-0423,24/04/2025,Germany,DrugE,Rash,Serious,Recovered,Male,45-64,Spontaneous
+PV-0424,01/10/2025,Poland,DrugD,Vomiting,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0425,30/06/2025,UK,DrugF,Pruritus,Non-Serious,Recovering,Female,45-64,Literature
+PV-0426,12/02/2025,Netherlands,DrugB,Rash,Non-Serious,Not Recovered,Male,18-44,Spontaneous
+PV-0427,27/12/2025,Spain,DrugD,Nausea,Serious,Recovered,Female,18-44,Clinical Study
+PV-0428,18/03/2025,Poland,DrugD,Headache,Serious,Fatal,Male,45-64,Literature
+PV-0429,11/06/2025,Poland,DrugA,Rash,Non-Serious,Recovered,Male,65+,Clinical Study
+PV-0430,21/07/2025,Belgium,DrugA,Fatigue,Non-Serious,Recovered,Male,45-64,Clinical Study
+PV-0431,15/09/2025,Netherlands,DrugD,Fatigue,Serious,Recovered,Female,45-64,Clinical Study
+PV-0432,08/01/2025,Germany,DrugD,Fatigue,Non-Serious,Recovering,Male,45-64,Clinical Study
+PV-0433,16/10/2025,Netherlands,DrugF,Rash,Non-Serious,Not Recovered,Female,45-64,Health Authority
+PV-0434,17/10/2025,Italy,DrugA,Headache,Serious,Not Recovered,Female,18-44,Literature
+PV-0435,02/08/2025,Poland,DrugC,Fatigue,Non-Serious,Not Recovered,Female,65+,Spontaneous
+PV-0436,10/08/2025,Italy,DrugD,Vomiting,Serious,Recovered,Female,65+,Health Authority
+PV-0437,16/06/2025,Netherlands,DrugC,Headache,Serious,Not Recovered,Female,65+,Clinical Study
+PV-0438,24/09/2025,Belgium,DrugA,Rash,Non-Serious,Not Recovered,Male,18-44,Clinical Study
+PV-0439,26/01/2025,Germany,DrugD,Rash,Non-Serious,Recovered,Male,18-44,Clinical Study
+PV-0440,09/11/2025,Italy,DrugD,Nausea,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0441,11/10/2025,Netherlands,DrugC,Dizziness,Non-Serious,Not Recovered,Female,45-64,Clinical Study
+PV-0442,11/06/2025,UK,DrugC,Nausea,Non-Serious,Recovered,Female,18-44,Clinical Study
+PV-0443,22/12/2025,Italy,DrugC,Fever,Non-Serious,Recovering,Male,65+,Clinical Study
+PV-0444,30/07/2025,Germany,DrugF,Dizziness,Non-Serious,Not Recovered,Female,45-64,Clinical Study
+PV-0445,03/08/2025,Spain,DrugC,Headache,Serious,Not Recovered,Male,65+,Spontaneous
+PV-0446,30/01/2025,Italy,DrugA,Rash,Serious,Recovered,Male,18-44,Clinical Study
+PV-0447,05/07/2025,Italy,DrugC,Fatigue,Non-Serious,Not Recovered,Female,45-64,Literature
+PV-0448,02/12/2025,UK,DrugF,Vomiting,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0449,09/01/2025,France,DrugF,Rash,Non-Serious,Recovered,Male,18-44,Literature
+PV-0450,07/04/2025,Poland,DrugE,Fatigue,Non-Serious,Recovering,Female,45-64,Clinical Study
+PV-0451,22/06/2025,Spain,DrugB,Fever,Serious,Recovered,Female,65+,Literature
+PV-0452,06/01/2025,Spain,DrugF,Vomiting,Non-Serious,Not Recovered,Female,65+,Health Authority
+PV-0453,26/06/2025,Poland,DrugF,Fever,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0454,25/05/2025,Netherlands,DrugA,Vomiting,Non-Serious,Not Recovered,Male,45-64,Health Authority
+PV-0455,14/11/2025,France,DrugB,Dizziness,Serious,Recovering,Male,65+,Literature
+PV-0456,15/12/2025,Poland,DrugE,Rash,Non-Serious,Recovering,Female,18-44,Literature
+PV-0457,23/01/2025,France,DrugF,Rash,Serious,Fatal,Male,65+,Health Authority
+PV-0458,17/05/2025,Italy,DrugA,Nausea,Serious,Recovering,Male,45-64,Spontaneous
+PV-0459,12/10/2025,Belgium,DrugA,Vomiting,Serious,Recovering,Male,65+,Health Authority
+PV-0460,23/08/2025,Italy,DrugF,Rash,Non-Serious,Not Recovered,Male,18-44,Literature
+PV-0461,02/02/2025,France,DrugC,Headache,Non-Serious,Recovered,Female,65+,Spontaneous
+PV-0462,12/11/2025,Germany,DrugC,Rash,Non-Serious,Recovering,Female,45-64,Literature
+PV-0463,04/03/2025,Germany,DrugE,Headache,Serious,Recovered,Female,45-64,Literature
+PV-0464,10/01/2025,Spain,DrugF,Dizziness,Non-Serious,Recovered,Male,18-44,Clinical Study
+PV-0465,02/03/2025,France,DrugA,Fever,Non-Serious,Recovered,Female,45-64,Literature
+PV-0466,13/06/2025,Poland,DrugA,Fever,Serious,Recovered,Male,45-64,Literature
+PV-0467,26/07/2025,Belgium,DrugE,Rash,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0468,08/04/2025,Netherlands,DrugA,Vomiting,Non-Serious,Recovering,Female,45-64,Literature
+PV-0469,05/05/2025,Belgium,DrugD,Dizziness,Serious,Not Recovered,Female,18-44,Clinical Study
+PV-0470,09/04/2025,UK,DrugD,Pruritus,Non-Serious,Recovering,Female,18-44,Health Authority
+PV-0471,08/07/2025,France,DrugB,Fatigue,Serious,Fatal,Male,65+,Spontaneous
+PV-0472,17/09/2025,Poland,DrugB,Pruritus,Non-Serious,Recovering,Male,45-64,Clinical Study
+PV-0473,16/06/2025,Germany,DrugB,Vomiting,Non-Serious,Not Recovered,Female,45-64,Health Authority
+PV-0474,17/04/2025,Spain,DrugF,Rash,Serious,Not Recovered,Male,65+,Spontaneous
+PV-0475,21/11/2025,Spain,DrugC,Nausea,Non-Serious,Recovering,Male,45-64,Clinical Study
+PV-0476,09/04/2025,Netherlands,DrugB,Pruritus,Serious,Recovered,Female,18-44,Spontaneous
+PV-0477,23/06/2025,France,DrugC,Nausea,Non-Serious,Not Recovered,Female,65+,Clinical Study
+PV-0478,10/06/2025,Germany,DrugA,Fever,Non-Serious,Recovering,Female,45-64,Health Authority
+PV-0479,21/11/2025,Belgium,DrugE,Nausea,Non-Serious,Recovered,Female,18-44,Literature
+PV-0480,05/04/2025,Italy,DrugC,Vomiting,Serious,Recovered,Female,65+,Clinical Study
+PV-0481,21/03/2025,UK,DrugD,Vomiting,Non-Serious,Recovering,Female,18-44,Clinical Study
+PV-0482,13/06/2025,France,DrugD,Nausea,Non-Serious,Recovered,Female,65+,Literature
+PV-0483,07/07/2025,UK,DrugF,Nausea,Non-Serious,Recovering,Male,18-44,Literature
+PV-0484,16/07/2025,UK,DrugB,Vomiting,Non-Serious,Not Recovered,Female,45-64,Spontaneous
+PV-0485,11/02/2025,Italy,DrugF,Fatigue,Non-Serious,Recovered,Male,65+,Literature
+PV-0486,01/12/2025,Germany,DrugF,Fever,Non-Serious,Not Recovered,Male,65+,Spontaneous
+PV-0487,02/06/2025,UK,DrugB,Fatigue,Serious,Fatal,Female,45-64,Health Authority
+PV-0488,08/01/2025,France,DrugB,Dizziness,Serious,Fatal,Female,65+,Literature
+PV-0489,11/08/2025,Spain,DrugF,Nausea,Non-Serious,Recovered,Female,18-44,Health Authority
+PV-0490,28/02/2025,UK,DrugA,Nausea,Non-Serious,Not Recovered,Female,18-44,Spontaneous
+PV-0491,16/07/2025,Poland,DrugD,Headache,Serious,Fatal,Male,18-44,Spontaneous
+PV-0492,02/10/2025,Spain,DrugB,Fever,Non-Serious,Recovering,Female,18-44,Spontaneous
+PV-0493,23/05/2025,UK,DrugB,Dizziness,Serious,Recovered,Female,65+,Health Authority
+PV-0494,31/01/2025,UK,DrugC,Pruritus,Non-Serious,Not Recovered,Male,65+,Health Authority
+PV-0495,15/05/2025,France,DrugA,Headache,Serious,Recovering,Female,65+,Literature
+PV-0496,05/06/2025,Germany,DrugF,Dizziness,Non-Serious,Recovered,Female,18-44,Literature
+PV-0497,13/10/2025,France,DrugB,Pruritus,Non-Serious,Recovered,Male,18-44,Health Authority
+PV-0498,02/12/2025,Netherlands,DrugE,Fatigue,Non-Serious,Not Recovered,Female,65+,Literature
+PV-0499,22/03/2025,Germany,DrugD,Rash,Serious,Fatal,Female,45-64,Literature
+PV-0500,17/02/2025,Spain,DrugD,Fatigue,Non-Serious,Recovering,Male,45-64,Spontaneous
