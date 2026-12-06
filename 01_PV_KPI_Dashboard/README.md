@@ -7,27 +7,34 @@ Project Overview
 
 This project demonstrates the development of a Pharmacovigilance Key Performance Indicator (KPI) Dashboard using synthetic adverse event data.
 
-The objective is to monitor drug safety reporting trends and support evidence-based decision-making through interactive visualizations.
+The objective is to monitor drug safety reporting trends and support evidence-based decision-making through data visualizations and KPI reporting.
 
 Business Problem
 
-Pharmacovigilance teams process large volumes of Individual Case Safety Reports (ICSRs). Effective monitoring of case volume, seriousness, product distribution, and reporting trends is critical for maintaining compliance and patient safety.
+Pharmacovigilance teams process large volumes of Individual Case Safety Reports (ICSRs). Effective monitoring of case volume, seriousness, product distribution, and reporting trends is critical for maintaining regulatory compliance and patient safety.
+
+
+This dashboard provides key metrics that will help support safety surveillance activities and operational decision-making.
+
 
 Objectives
 
-Monitor total case volume
-Analyze serious versus non-serious cases e,g Adverse events of special interest
-Evaluate product-level reporting trends
-Assess country distribution of reports
-Track monthly reporting activity
-Tools
+
+- Monitor total case volume
+- Analyze serious versus non-serious cases
+- Evaluate product-level reporting trends
+- Assess country distribution of reports
+- Track monthly reporting activity
+- Demonstrate drug safety analytics concepts using KPI reporting
+
+Tools used 
 Excel
 Power BI
 GitHub
 
 Dataset
 
-Synthetic pharmacovigilance data created for educational and portfolio purposes only.
+The project uses Synthetic pharmacovigilance data created for educational and portfolio purposes only.
 
 Planned Visualizations
 
@@ -36,4 +43,24 @@ Serious vs Non-Serious Cases
 Cases by Country
 Cases by Product
 Monthly Reporting Trends
+
+
+Future Enhancements
+
+- Compliance metrics
+- Signal detection indicators
+- Automated reporting workflows
+- Advanced safety analytics
+- Interactive Power BI dashboards
+
+
+
+Author
+Chepchumba Matelong
+Pharmacovigilance professional with a passion in drug safety analytics, KPI reporting, data visualization, and pharmacovigilance process improvement.
+
+
+License
+This project is licensed under the MIT License.
+
 
