@@ -27,7 +27,7 @@ Objectives
 - Track monthly reporting activity
 - Demonstrate drug safety analytics concepts using KPI reporting
 
-Tools used 
+Tools used: 
 Excel
 Power BI
 GitHub
@@ -35,6 +35,27 @@ GitHub
 Dataset
 
 The project uses Synthetic pharmacovigilance data created for educational and portfolio purposes only.
+No real patient data, confidential information, or proprietary safety data is included.
+
+
+Dataset Fields
+
+- Case ID
+- Report Date
+- Country
+- Product
+- Seriousness
+- Gender
+- Age Group
+- Event
+- Source
+- Outcome
+
+
+Dashboard Preview
+<img width="1432" height="751" alt="image" src="https://github.com/user-attachments/assets/3324c1db-fed8-4236-8de9-7e970baad4d4" />
+
+
 
 Planned Visualizations
 
